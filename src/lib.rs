@@ -227,7 +227,7 @@ pub mod primitives {
         #[must_use]
         pub fn is_leading_surrogate(&self) -> bool {
             match self {
-                Self::Surrogate(c) => *c >= 0xD008 && *c <= 0xDBFF,
+                Self::Surrogate(c) => *c >= 0xD800 && *c <= 0xDBFF,
                 Self::Scalar(_) => false,
             }
         }
